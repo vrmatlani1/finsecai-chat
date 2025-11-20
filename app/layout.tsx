@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "AgentKit demo",
+  title: "FinsecAI - Settlement Orders",
   description: "Demo of ChatKit with hosted workflow",
 };
 
